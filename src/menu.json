@@ -1,16 +1,18 @@
 {
   "schemaVersion": 1,
-  "restaurantName": "TEST QR",
+  "restaurantName": "YEDOY",
   "subtitle": "Restorant",
   "tagline": "Geleneksel Lezzetler",
-  "updatedAt": "2026-12-05T10:26:03.004Z",
+  "updatedAt": "2026-12-05T10:37:50.558Z",
   "categories": [
     {
+      "id": "cmsuchs5g0009cbotzjs5po1f",
       "category": "🥖 Pideler",
       "items": [
         {
+          "id": "cmsuchs5h000acbotditl234p",
           "name": "Kıymalı",
-          "image": "pideler_kiymali.webp",
+          "image": "pideler_kiymali-67473e0a.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -23,8 +25,9 @@
           ]
         },
         {
+          "id": "cmsuchs5h000dcbotuv2xn12m",
           "name": "Lahmacun",
-          "image": "pideler_lahmacun.webp",
+          "image": "pideler_lahmacun-d295305e.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -37,8 +40,9 @@
           ]
         },
         {
+          "id": "cmsuchs5h000gcbotmmnqpccy",
           "name": "Kuşbaşılı",
-          "image": "pideler_kusbasili.webp",
+          "image": "pideler_kusbasili-118e7b74.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -51,8 +55,9 @@
           ]
         },
         {
+          "id": "cmsuchs5h000jcbota772jfml",
           "name": "Kuşbaşılı Yumurtalı",
-          "image": "pideler_kusbasili_yumurtali.webp",
+          "image": "pideler_kusbasili_yumurtali-ec480e31.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -65,8 +70,9 @@
           ]
         },
         {
+          "id": "cmsuchs5h000mcboth7bhn6wy",
           "name": "Kuşbaşılı Kaşarlı",
-          "image": "pideler_kusbasili_kasarli.webp",
+          "image": "pideler_kusbasili_kasarli-c8244086.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -79,8 +85,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i000pcbotsb615605",
           "name": "Kıymalı Yumurtalı",
-          "image": "pideler_kiymali_yumurtali.webp",
+          "image": "pideler_kiymali_yumurtali-067b7022.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -93,8 +100,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i000scbot0ax6z59b",
           "name": "Karışık",
-          "image": "pideler_karisik.webp",
+          "image": "pideler_karisik-f289b602.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -107,8 +115,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i000vcbotxn5axtsu",
           "name": "Kıyma Kaşar Yumurta",
-          "image": "pideler_kiyma_kasar_yumurta.webp",
+          "image": "pideler_kiyma_kasar_yumurta-f289b602.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -121,8 +130,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i000ycbotclqeuhbc",
           "name": "Kıyma Kaşar",
-          "image": "pideler_kiyma_kasar.webp",
+          "image": "pideler_kiyma_kasar-e3873289.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -135,8 +145,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i0011cboth8fdmp5f",
           "name": "Kuşbaşı Kaşar Yumurta",
-          "image": "pideler_kusbasili_yumurtali.webp",
+          "image": "pideler_kusbasi_kasar_yumurta-5ea47ba0.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -149,8 +160,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i0014cbotruty81ki",
           "name": "Kaşarlı",
-          "image": "pideler_kasarli.webp",
+          "image": "pideler_kasarli-8c4c032d.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -163,8 +175,9 @@
           ]
         },
         {
+          "id": "cmsuchs5i0017cbot65emzqj6",
           "name": "Kaşarlı Sebzeli",
-          "image": "pideler_kasarli_sebzeli.webp",
+          "image": "pideler_kasarli_sebzeli-22a416b7.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -179,12 +192,18 @@
       ]
     },
     {
+      "id": "cmsuchs5o001acbotcam97kmq",
       "category": "🥩 Kebaplar",
       "items": [
         {
+          "id": "cmsuchs5o001bcbot6ficqvi5",
           "name": "Adana",
-          "image": "kebaplar_adana.webp",
+          "image": "kebaplar_adana-062098af.webp",
           "sizes": [
+            {
+              "size": "0.5 porsiyon",
+              "price": 170
+            },
             {
               "size": "1 porsiyon",
               "price": 340
@@ -192,17 +211,18 @@
             {
               "size": "1.5 porsiyon",
               "price": 510
-            },
-            {
-              "size": "0.5 porsiyon",
-              "price": 170
             }
           ]
         },
         {
+          "id": "cmsuchs5o001fcbot8l1makj8",
           "name": "Tavuk Şiş",
-          "image": "kebaplar_tavuk_sis.webp",
+          "image": "kebaplar_tavuk_sis-e9cf3b63.webp",
           "sizes": [
+            {
+              "size": "0.5 porsiyon",
+              "price": 140
+            },
             {
               "size": "1 porsiyon",
               "price": 280
@@ -210,17 +230,18 @@
             {
               "size": "1.5 porsiyon",
               "price": 420
-            },
-            {
-              "size": "0.5 porsiyon",
-              "price": 140
             }
           ]
         },
         {
+          "id": "cmsuchs5o001jcbotro126qva",
           "name": "Kanat",
-          "image": "kebaplar_kanat.webp",
+          "image": "kebaplar_kanat-288e2d95.webp",
           "sizes": [
+            {
+              "size": "0.5 porsiyon",
+              "price": 145
+            },
             {
               "size": "1 porsiyon",
               "price": 290
@@ -228,16 +249,13 @@
             {
               "size": "1.5 porsiyon",
               "price": 435
-            },
-            {
-              "size": "0.5 porsiyon",
-              "price": 145
             }
           ]
         },
         {
+          "id": "cmsuchs5o001ncbotbdxfagx2",
           "name": "Beyti",
-          "image": "kebaplar_beyti.webp",
+          "image": "kebaplar_beyti-ca205c18.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -250,8 +268,9 @@
           ]
         },
         {
+          "id": "cmsuchs5o001qcbotby4f1r6y",
           "name": "Sac Kavurma",
-          "image": "kebaplar_sac_kavurma.webp",
+          "image": "kebaplar_sac_kavurma-20a4fe24.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -264,8 +283,9 @@
           ]
         },
         {
+          "id": "cmsuchs5p001tcboti25epwai",
           "name": "Kiremitte Tavuk",
-          "image": "kebaplar_kiremitte_tavuk.webp",
+          "image": "kebaplar_kiremitte_tavuk-b1ff0031.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -278,8 +298,9 @@
           ]
         },
         {
+          "id": "cmsuchs5p001wcbotook79jx4",
           "name": "Kiremitte Kuşbaşı",
-          "image": "kebaplar_kiremitte_kusbasi.webp",
+          "image": "kebaplar_kiremitte_kusbasi-1f1d1959.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -292,9 +313,14 @@
           ]
         },
         {
+          "id": "cmsuchs5p001zcboto9bi6epe",
           "name": "Et Şiş",
-          "image": "kebaplar_et_sis.webp",
+          "image": "kebaplar_et_sis-caac823a.webp",
           "sizes": [
+            {
+              "size": "0.5 porsiyon",
+              "price": 235
+            },
             {
               "size": "1 porsiyon",
               "price": 470
@@ -302,17 +328,18 @@
             {
               "size": "1.5 porsiyon",
               "price": 705
-            },
-            {
-              "size": "0.5 porsiyon",
-              "price": 235
             }
           ]
         },
         {
+          "id": "cmsuchs5p0023cbottj7hoqvg",
           "name": "Ciğer Şiş",
-          "image": "kebaplar_ciger_sis.webp",
+          "image": "kebaplar_ciger_sis-0743f30d.webp",
           "sizes": [
+            {
+              "size": "0.5 porsiyon",
+              "price": 195
+            },
             {
               "size": "1 porsiyon",
               "price": 390
@@ -320,16 +347,13 @@
             {
               "size": "1.5 porsiyon",
               "price": 585
-            },
-            {
-              "size": "0.5 porsiyon",
-              "price": 195
             }
           ]
         },
         {
+          "id": "cmsuchs5p0027cbotrsg5zlgc",
           "name": "Yedoy Special",
-          "image": "kebaplar_yedoy_special.webp",
+          "image": "kebaplar_yedoy_special-dc3c121b.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -342,8 +366,9 @@
           ]
         },
         {
+          "id": "cmsuchs5p002acbotnmmvzuia",
           "name": "Karışık Izgara",
-          "image": "kebaplar_karisik_izgara.webp",
+          "image": "kebaplar_karisik_izgara-89050481.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
@@ -358,44 +383,49 @@
       ]
     },
     {
+      "id": "cmsuchs5r002dcbotu00v5i8o",
       "category": "🍲 Çorbalar",
       "items": [
         {
+          "id": "cmsuchs5r002ecbot13j4aytm",
           "name": "Mercimek",
-          "image": "corbalar_mercimek.webp",
+          "image": "corbalar_mercimek-e305cf47.webp",
           "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 100
-            },
             {
               "size": "0.5 porsiyon",
               "price": 60
+            },
+            {
+              "size": "1 porsiyon",
+              "price": 100
             }
           ]
         },
         {
+          "id": "cmsuchs5r002hcbot3njjap8k",
           "name": "Ezogelin",
-          "image": "corbalar_ezogelin.webp",
+          "image": "corbalar_ezogelin-123a853d.webp",
           "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 100
-            },
             {
               "size": "0.5 porsiyon",
               "price": 60
+            },
+            {
+              "size": "1 porsiyon",
+              "price": 100
             }
           ]
         }
       ]
     },
     {
+      "id": "cmsuchs5z002kcbot53e74srh",
       "category": "🥤 İçecekler",
       "items": [
         {
+          "id": "cmsuchs5z002lcbotpshrpvyd",
           "name": "Su 0.5lt",
-          "image": "icecekler_su_05lt.webp",
+          "image": "icecekler_su_0_5lt-ee5f9fd7.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -404,8 +434,9 @@
           ]
         },
         {
+          "id": "cmsuchs5z002ncbotlgxdecjg",
           "name": "Su 1.5lt",
-          "image": "icecekler_su_15lt.webp",
+          "image": "icecekler_su_1_5lt-4bfe3098.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -414,8 +445,9 @@
           ]
         },
         {
+          "id": "cmsuchs5z002pcbot4k32199a",
           "name": "Su 5lt",
-          "image": "icecekler_su_5lt.webp",
+          "image": "icecekler_su_5lt-5f1a0cb8.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -424,8 +456,9 @@
           ]
         },
         {
+          "id": "cmsuchs5z002rcboti9q8uc3e",
           "name": "Soda",
-          "image": "icecekler_soda.webp",
+          "image": "icecekler_soda-81a9bad8.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -434,8 +467,9 @@
           ]
         },
         {
+          "id": "cmsuchs5z002tcbotmfbcxnud",
           "name": "Şalgam",
-          "image": "icecekler_salgam.webp",
+          "image": "icecekler_salgam-3f030126.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -444,8 +478,20 @@
           ]
         },
         {
+          "id": "cmsuchs5z002vcbotp201x0ea",
+          "name": "Şalgam 1lt",
+          "image": "icecekler_salgam_1lt-c10e47d1.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs60002xcbotgrn36y3h",
           "name": "Kutu Meyve Suyu",
-          "image": "icecekler_kutu_meyve_suyu.webp",
+          "image": "icecekler_kutu_meyve_suyu-8126f024.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -454,8 +500,9 @@
           ]
         },
         {
-          "name": "Kutu Kola",
-          "image": "icecekler_kutu_kola.webp",
+          "id": "cmsuchs60002zcbot9r4euwi0",
+          "name": "Kutu Kola / Zero",
+          "image": "icecekler_kutu_kola_zero-8431f894.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -464,8 +511,9 @@
           ]
         },
         {
-          "name": "Kutu Kola Zero",
-          "image": "icecekler_kutu_kola_zero.webp",
+          "id": "cmsuchs600031cbotfu9gxakl",
+          "name": "Kutu Pepsi / Zero",
+          "image": "icecekler_kutu_pepsi_zero-c49f40ba.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -474,28 +522,9 @@
           ]
         },
         {
-          "name": "Kutu Pepsi",
-          "image": "icecekler_kutu_pepsi.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 80
-            }
-          ]
-        },
-        {
-          "name": "Kutu Pepsi Zero",
-          "image": "icecekler_kutu_pepsi_zero.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 80
-            }
-          ]
-        },
-        {
+          "id": "cmsuchs610033cbotd64l5lys",
           "name": "Kutu Sprite",
-          "image": "icecekler_kutu_sprite.webp",
+          "image": "icecekler_kutu_sprite-f4bd9321.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -504,8 +533,9 @@
           ]
         },
         {
+          "id": "cmsuchs610035cbotad07ltj2",
           "name": "Kutu Fanta",
-          "image": "icecekler_kutu_fanta.webp",
+          "image": "icecekler_kutu_fanta-7e52d93a.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -514,8 +544,9 @@
           ]
         },
         {
+          "id": "cmsuchs610037cbotcn8uy010",
           "name": "Kutu Didi",
-          "image": "icecekler_kutu_didi.webp",
+          "image": "icecekler_kutu_didi-49613386.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -524,8 +555,9 @@
           ]
         },
         {
+          "id": "cmsuchs610039cbot85snbbne",
           "name": "Şişe Kola",
-          "image": "icecekler_sise_kola.webp",
+          "image": "icecekler_sise_kola-fc86979e.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -534,8 +566,9 @@
           ]
         },
         {
+          "id": "cmsuchs61003bcbotk6d59edp",
           "name": "Şişe Gazoz",
-          "image": "icecekler_sise_gazoz.webp",
+          "image": "icecekler_sise_gazoz-a80bb3c0.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -544,8 +577,31 @@
           ]
         },
         {
+          "id": "cmsuchs61003dcbotqo5c4i8m",
+          "name": "Şişe Çamlıca Gazoz Portakal",
+          "image": "icecekler_sise_camlica_gazoz_portakal-8056a2e1.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs61003fcbotcx52wnav",
+          "name": "Şişe Uludağ Sade Gazoz",
+          "image": "icecekler_sise_uludag_sade_gazoz-e313e7f4.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs61003hcbotv6nf5m7m",
           "name": "Kola 1lt",
-          "image": "icecekler_kola_1lt.webp",
+          "image": "icecekler_kola_1lt-5c24bd04.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -554,8 +610,9 @@
           ]
         },
         {
+          "id": "cmsuchs62003jcbotllu3j0p6",
           "name": "Kola 2.5lt",
-          "image": "icecekler_kola_25lt.webp",
+          "image": "icecekler_kola_2_5lt-5c24bd04.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -564,8 +621,9 @@
           ]
         },
         {
-          "name": "Fanta 1lt",
-          "image": "icecekler_fanta_1lt.webp",
+          "id": "cmsuchs62003lcbotsboge7s2",
+          "name": "Pepsi 1lt",
+          "image": "icecekler_pepsi_1lt-e1048535.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -574,8 +632,9 @@
           ]
         },
         {
-          "name": "Fanta 2.5lt",
-          "image": "icecekler_fanta_25lt.webp",
+          "id": "cmsuchs62003ncbotkdzrtksd",
+          "name": "Pepsi 2.5lt",
+          "image": "icecekler_pepsi_2_5lt-e1048535.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -584,8 +643,53 @@
           ]
         },
         {
+          "id": "cmsuchs62003pcbot3d32rfia",
+          "name": "Fanta 1lt",
+          "image": "icecekler_fanta_1lt-d87800dc.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs62003rcbotmvcftbc2",
+          "name": "Fanta 2.5lt",
+          "image": "icecekler_fanta_2_5lt-d87800dc.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 120
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs62003tcbotiqpoed7e",
+          "name": "Uludağ Gazoz 1lt",
+          "image": "icecekler_uludag_gazoz_1lt-dc7a7bb0.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs62003vcbotyhyawn86",
+          "name": "Uludağ Gazoz 2.5lt",
+          "image": "icecekler_uludag_gazoz_2_5lt-dc7a7bb0.webp",
+          "sizes": [
+            {
+              "size": "1 adet",
+              "price": 120
+            }
+          ]
+        },
+        {
+          "id": "cmsuchs62003xcbotciui48r2",
           "name": "Ayran Küçük",
-          "image": "icecekler_ayran_kucuk.webp",
+          "image": "icecekler_ayran_kucuk-2b40f25b.webp",
           "sizes": [
             {
               "size": "Küçük Boy",
@@ -594,8 +698,9 @@
           ]
         },
         {
+          "id": "cmsuchs63003zcbothckepcu8",
           "name": "Ayran Büyük",
-          "image": "icecekler_ayran_buyuk.webp",
+          "image": "icecekler_ayran_buyuk-55ac179d.webp",
           "sizes": [
             {
               "size": "Büyük Boy",
@@ -604,93 +709,26 @@
           ]
         },
         {
-          "name": "Pepsi 1lt",
-          "image": "icecekler_pepsi_1lt.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 100
-            }
-          ]
-        },
-        {
-          "name": "Pepsi 2.5lt",
-          "image": "icecekler_pepsi_25lt.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 120
-            }
-          ]
-        },
-        {
-          "name": "Uludağ Gazoz 1lt",
-          "image": "icecekler_uludag_gazoz_1lt.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 100
-            }
-          ]
-        },
-        {
-          "name": "Uludağ Gazoz 2.5lt",
-          "image": "icecekler_uludag_gazoz_25lt.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 120
-            }
-          ]
-        },
-        {
-          "name": "Şalgam 1lt",
-          "image": "icecekler_salgam_1lt.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 100
-            }
-          ]
-        },
-        {
+          "id": "cmsuchs630041cbotev5xkhgc",
           "name": "Ayran 1lt",
-          "image": "icecekler_ayran_1lt.webp",
+          "image": "icecekler_ayran_1lt-59c07e93.webp",
           "sizes": [
             {
               "size": "1 adet",
               "price": 100
-            }
-          ]
-        },
-        {
-          "name": "Şişe Çamlıca Gazoz Portakal",
-          "image": "icecekler_sise_camlica_gazoz_portakal.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 60
-            }
-          ]
-        },
-        {
-          "name": "Şişe Uludağ Sade Gazoz",
-          "image": "icecekler_sise_uludag_sade_gazoz.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 60
             }
           ]
         }
       ]
     },
     {
+      "id": "cmsuchs640043cbotlq4sduiq",
       "category": "🍰 Tatlılar",
       "items": [
         {
+          "id": "cmsuchs650044cbot08tttcr9",
           "name": "Kadayıf",
-          "image": "tatlilar_kadayif.webp",
+          "image": "tatlilar_kadayif-b1d88ac2.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -699,8 +737,9 @@
           ]
         },
         {
+          "id": "cmsuchs650046cbotvjmfdob2",
           "name": "Künefe",
-          "image": "tatlilar_kunefe.webp",
+          "image": "tatlilar_kunefe-57a2cfa6.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -709,8 +748,9 @@
           ]
         },
         {
+          "id": "cmsuchs650048cbotuj1t9gce",
           "name": "Baklava",
-          "image": "tatlilar_baklava.webp",
+          "image": "tatlilar_baklava-f600168d.webp",
           "sizes": [
             {
               "size": "1 adet",
@@ -721,11 +761,13 @@
       ]
     },
     {
+      "id": "cmsuchs67004acbotot4iz5yd",
       "category": "🫓 Lavaş - Pide İç",
       "items": [
         {
+          "id": "cmsuchs67004bcboto9gk3gli",
           "name": "Lavaş",
-          "image": "lavas_pide_ic_lavas.webp",
+          "image": "lavas_pide_ic_lavas-a94ad4a0.webp",
           "sizes": [
             {
               "size": "1 adet, Hazır",
@@ -734,8 +776,9 @@
           ]
         },
         {
+          "id": "cmsuchs67004dcbotoo3ae9b0",
           "name": "Pide Hazırlama",
-          "image": "lavas_pide_ic_pide_hazirlama.webp",
+          "image": "lavas_pide_ic_pide_hazirlama-67473e0a.webp",
           "sizes": [
             {
               "size": "1 adet, Hazır",
