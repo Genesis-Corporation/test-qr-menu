@@ -3,7 +3,7 @@
   "restaurantName": "GENESİS CORPORATION",
   "subtitle": "TEST GENESIS RESTAURANT",
   "tagline": "Geleneksel Lezzetleeeer Test Ediliyor...",
-  "updatedAt": "2026-12-05T12:18:32.479Z",
+  "updatedAt": "2026-12-05T12:19:25.357Z",
   "categories": [
     {
       "id": "cmxaczwiv004zemotm07yt5vo",
@@ -20,7 +20,7 @@
             },
             {
               "size": "1 porsiyon",
-              "price": 1453
+              "price": 1071
             }
           ]
         },
