@@ -3,7 +3,7 @@
   "restaurantName": "YEDOY",
   "subtitle": "Restorant",
   "tagline": "Geleneksel Lezzetler",
-  "updatedAt": "2026-12-08T17:16:04.329Z",
+  "updatedAt": "2026-12-08T17:30:34.371Z",
   "categories": [
     {
       "id": "cmxex0q6g0009kouwazplu9yx",
@@ -20,7 +20,7 @@
             },
             {
               "size": "1 porsiyon",
-              "price": 1453
+              "price": 1071
             }
           ]
         },
